@@ -5,4 +5,5 @@ __pycache__/
 *.pyc
 .Rhistory
 .RData
-.Rproj.user/
+.Rproj.user/results\ext_v2\*.gct.gz 
+data\raw\gtex\tpm_*.gct.gz 

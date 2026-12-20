@@ -1,0 +1,8 @@
+name: mito-aging
+channels:
+  - defaults
+dependencies:
+  - r-base=4.3
+  - python=3.10
+  - openbabel
+prefix: C:\Users\CC\anaconda3\envs\mito-aging
