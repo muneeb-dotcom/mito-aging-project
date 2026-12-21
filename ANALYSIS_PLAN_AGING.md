@@ -9,3 +9,4 @@ Q3: IPF vs control lung shows lower signature and higher senescence (GEO, access
 Caveat: bulk tissue; age effects may reflect composition shifts. Top hits get composition controls before any claim.
 
  
+ 
