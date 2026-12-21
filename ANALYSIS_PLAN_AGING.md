@@ -26,3 +26,5 @@ Fail: no group difference after covariates, or opposite sign. Report as such.
 
  
 ## Result Q3: A FAILS (signature not lower in IPF: +0.21 SD, p=0.15; GSE92592 +0.02). C holds (SenMayo higher in IPF, +0.41 SD, p=0.0002). D no age effect within controls or IPF. CHP comparisons unreliable pending batch check (senescence -1.0 SD). Signature does not transfer to lung fibrosis. 
+ 
+## Q3 post hoc batch/site check: signature still not lower in IPF in any model (+0.24 to +0.41 SD, p 0.06 to 0.11). SenMayo IPF increase (+0.34 to +0.37 SD) disappears within one site (LTRC only, +0.08 SD, p=0.55). SenMayo result inconclusive; CHP results dropped (batch confounded). 
