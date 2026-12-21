@@ -8,5 +8,19 @@ Q3: IPF vs control lung shows lower signature and higher senescence (GEO, access
 
 Caveat: bulk tissue; age effects may reflect composition shifts. Top hits get composition controls before any claim.
 
- 
- 
+## Q3 plan (committed before any IPF data analysis)
+
+Datasets: GSE150910 (primary), GSE92592 and GSE47460 (replication). Frozen signature: signature\_frozen\_v1.csv. SenMayo: senmayo\_genes.txt.
+
+Framing: positive control for fibrosis, not an aging mechanism test (signature derived from regeneration vs scarring).
+
+A. Pass: signature lower in IPF than control in GSE150910, p<0.05 after age and sex (and smoking if recorded); same sign, p<0.05 in GSE92592.
+
+B. Report CHP vs control and IPF vs CHP. If CHP shows the same drop, the signature reads fibrosis in general, not IPF.
+
+C. SenMayo: report IPF vs control after age and sex.
+
+D. Age: report age slope of the signature within controls and within IPF separately.
+
+Fail: no group difference after covariates, or opposite sign. Report as such.
+
